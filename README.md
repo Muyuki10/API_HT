@@ -37,8 +37,8 @@ A API atua como a ponte central entre o aplicativo dos familiares/pacientes e o 
                  │
                  ▼  (Queries SQL / Persistência)
        [ Banco de Dados PostgreSQL ]    ◄── Modelagem deste repositório
+```
 
----
+## **Modelagem de Dados**
 
-## **modelagem de dados**
 <img width="1482" height="910" alt="image" src="https://github.com/user-attachments/assets/ad7caa22-0033-48e6-82be-9cfe39da4d37" />
